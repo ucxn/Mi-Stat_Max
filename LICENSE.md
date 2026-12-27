@@ -81,11 +81,11 @@ Regardless of the license used, the author's prominent attribution must be retai
 
 *这些条款构成对SUL的合理使用的补充和解释说明。*
 
-您可以收取通常范围内交易双方认为合理的、与本程序没有直接或间接关联的技术服务费；例如：帮助用户上门安装路由器时附赠增值服务，但不得以哥哥科技的字号宣传；
+您可以收取交易双方通常认为合理的技术服务费，例如上门安装路由器时顺带提供的增值服务，但不得以哥哥科技的字号宣传。
 
-服务原则上应当以含有明确物理成本的线下服务为主，但不得以附带安装调试该脚本为由收取任何附加费用；不得以本程序的取得、复制、安装、配置、调试、更新、维护或者排错为对价；<br>若在线平台以不合理理由收取关于本程序的直接费用、**且修改了任何署名**，视为掩盖实质上为分发该软件所收取的费用。
+服务以带有实际物理成本的线下服务为主；单为附带安装、调试本程序而加收费用的需谨慎。您清楚理解并明白：本程序的分享、发布、开发、开放、使用、取得、复制、安装、配置、调试、更新、维护和排错，最核心的对价就是：持续、显著、无疑义地尊重并保留所有“哥哥科技”署名。<br>在线平台以不合理理由就本程序直接收费、**且改动了任何署名**的，视为在掩盖实质上的分发收费。
 
-最简单的方式是直接分享官方GitHub或B站链接，否则在任何情况下，您有义务保证所有显式或潜在的署名，及任何形式或意义上的名字，完全不会被 *移除、篡改或者误导性呈现*，严格地以不弱于原样保留或增强的显著程度呈现，否则因包括但不限于显示造成的任何责任由您自行承担。<br>无论如何、任何情况下均严格禁止移除任何作者的任何名字；否则将本软件本身源码或可执行产物打包倒卖将被视为恶意，也不得作为售卖的商品的赠品。
+最简单的方式是直接分享官方GitHub或B站链接，否则在任何情况下，您有义务保证所有显式或潜在的署名，及任何形式或意义上的名字，完全不会被 *移除、篡改或者误导性呈现*，严格地以不弱于原样保留或增强的显著程度呈现，否则因包括但不限于显示造成的任何责任由您自行承担。<br>无论如何、任何情况下均严格禁止移除任何作者的任何名字；否则将本软件本身源码或可执行产物再打包倒卖，一律视为恶意，也不得充作售卖商品的赠品。
 
 任何偏离原有署名方式的做法，须事先取得我的明确同意。
 
@@ -203,15 +203,19 @@ Once the Software's principal functionality operates normally, and the Software 
 
 *This section and the attribution section above are severable. Under all circumstances, **the attribution provisions must be fully enforced**. Any irreconcilable conflict arising from applicable law or between licensing provisions shall not affect the validity of other provisions that are not in conflict. Provisions may be subdivided into smaller constituent parts; a complete sentence shall not simply be treated as an indivisible whole. To the fullest extent permitted by law, an interpretation that reconciles the relevant provisions and is most favorable to the author's interests shall be adopted. I am the original author of this project in its entirety, and the addition of the foregoing supplemental terms is therefore reasonable.*
 
-You may charge technical service fees within a customary range that both parties to the transaction consider reasonable and that have no direct or indirect connection with this program; for example, you may provide complimentary value-added services while installing a router at a customer's premises, but you must not promote such services under the name “哥哥科技”.
+*These provisions supplement and explain reasonable use under the SUL.*
 
-Services should, in principle, primarily consist of offline services involving identifiable physical costs. However, no additional fee may be charged on the grounds that installation or configuration of this script is included. No payment or other consideration may be charged for obtaining, copying, installing, configuring, debugging, updating, maintaining, or troubleshooting this program.<br>
-Nor may you charge any fees relating to this program on online platforms, under any pretext, to disguise what is in substance a fee for distributing the software.<br>
-Under no circumstances may the software itself, whether in source-code or executable form, be packaged and resold, or provided as a complimentary gift accompanying a product offered for sale.
+You may charge technical service fees that both parties would ordinarily consider reasonable, for example for value-added services offered alongside an on-site router installation, but you must not promote them under the name “哥哥科技”.
+
+Such services should mainly be offline services with real physical costs; please think twice before charging extra merely for installing or configuring this program. You understand and accept that sharing, publishing, developing, opening, using, obtaining, copying, installing, configuring, debugging, updating, maintaining, and troubleshooting this program all come at one core price: continuously, prominently, and unambiguously respecting and keeping every “哥哥科技” attribution.<br>
+Where an online platform charges a direct fee for this program on unreasonable grounds **and has altered any attribution**, that fee is deemed a disguised charge for distributing the software.<br>
+
+The simplest way is to share the official GitHub or Bilibili link. Otherwise, in every case you must ensure that no attribution, explicit or embedded, and no name in any form or sense, is ever *removed, altered, or misleadingly presented*, and that each is shown with prominence no weaker than the original; any liability arising from display issues or anything else is yours.<br>
+Under no circumstances may any name of any author be removed; stripping the names and then packaging the software for sale, or handing it out as a gift with goods for sale, is deemed malicious.
 
 Any departure from the original manner of attribution requires my prior explicit consent.
 
-Developers of official, original factory firmware for MiHome Router already supported by this project may proceed with integration of this program on their own initiative, provided that attribution is retained. The specific form of attribution, and whether a more appropriate license can be provided, may be discussed with Xiaomi’s official team.
+Developers of official, original factory firmware for MiHome Router already supported by this project may proceed with integration of this program on their own initiative, provided that attribution is retained. The specific form of attribution, and whether a more appropriate license can be provided, may be discussed with Xiaomi’s official team (the least acceptable thing is removing 哥哥's name; by default, the attribution may not be weakened).
 
 ### On the English Name and Pinyin
 The recommended English name for "哥哥科技" is **BroTech**. Mandarin Romanization is not a valid substitute for the English translation—please do not refer to 哥哥科技 using pinyin romanizations like *Gege Keji* (though using *gege* on its own is fine). From an aesthetic standpoint, I just really don't want to see unnecessary "pinyin hell" in the program.
