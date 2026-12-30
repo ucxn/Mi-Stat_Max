@@ -2,7 +2,7 @@
 // @name            小米路由器增强 Mi-Stat_Max 小米路由器 WiFi 米家 后台网页 增强 脚本 插件 数学统计 分析
 // @name:en         MiWiFi-Stat_Max Xiaomi Router RD
 // @namespace       ucxn
-// @version         6.1.9
+// @version         6.2.0
 // @description     小米路由器增强组件 - 设备网速一键查看、WAN网速计算，设备流量统计与大屏查看
 // @copyright       哥哥科技. All Rights Reserved. 使用必要条件之一：不得删除源码、用户界面、文本中的任何“哥哥”；传播官方链接不限；除安装自用外任何使用传输均需查看许可证。
 // @description:en  Xiaomi Router Enhancement Module—One-click device speed check, WAN speed calculation, device traffic statistics, and large-screen viewing
@@ -353,15 +353,15 @@ async function rSD() {
               let dU = cC.offUp - cS.lU, dD = cC.offDn - cS.lD;
               if (dU < 0 || dD < 0) {
                 if (dU < 0) { cS.uB += dU; cS.dpU = cS.lU; cS.oU += dU; }
-                if (dD < 0) { cS.dB += dD; cS.dpD = cS.lD; }
+                if (dD < 0) { cS.dB += dD; cS.dpD = cS.lD; cS.oD += dD; }
                 cS.aR = 3;
               } else if (cS.aR === 3) {
                 if (dU > 0 || dD > 0) {
                   if ((cS.dpD && dD >= cS.dpD) || (cS.dpU && dU >= cS.dpU)) {
                     if ((dU < cS.dpU * 2 || dU < cS.dpU + 1e8 * CONFIG.lanRefreshInterval) && (dD < cS.dpD * 2 || dD < cS.dpD + 1e9 * CONFIG.lanRefreshInterval)) {
-                      cS.uB += cS.dpU; cS.dB += cS.dpD; cS.oU += cS.dpU;
+                      cS.uB += cS.dpU; cS.dB += cS.dpD; cS.oU += cS.dpU; cS.oD += cS.dpD;
                     } else {
-                      cS.uB += dU; cS.oU += dU; cS.dB += dD; // Debug用
+                      cS.uB += dU; cS.oU += dU; cS.dB += dD; cS.oD += dD;
                     }
                     cS.aR = 2; if (CONFIG.盲漫游 === undefined) CONFIG.盲漫游 = 1;
                   } else {
@@ -821,7 +821,7 @@ if (typeof GM_setValue !== 'undefined' && S.rTick === 1) {
             dI.appendChild(cache.upBox);
           }
           if (cache.vIU !== cS.intUp || cache.vOU !== cC.offUp) { cache.vIU = cS.intUp; cache.vOU = cC.offUp; (cache.upVol ??= _tN(cache.upBox.querySelector('.v-vol'))).nodeValue = fVD(cS.intUp, cC.offUp); }
-          if (cache.kU !== ((hqU * inv_tot_cU * 10 + .5) | 0)) { cache.kU = (hqU * inv_tot_cU * 10 + .5) | 0; (cache.upPct ??= _tN(cache.upBox.querySelector('.v-pct'))).nodeValue = `${(cache.kU / 10) | 0}.${cache.kU % 10}%`; (cache.upBar ??= cache.upBox.querySelector('.zte-thin-bar-inner')).style.transform = `scaleX(${hqU * inv_tot_cU > 100 ? 1 : hqU * inv_tot_cU * 0.01})`; }
+          if (cache.kU !== ((hqU * inv_tot_cU * 10 + .5) | 0)) { cache.kU = (hqU * inv_tot_cU * 10 + .5) | 0; (cache.upPct ??= _tN(cache.upBox.querySelector('.v-pct'))).nodeValue = `${(cache.kU / 10) | 0}.${cache.kU % 10}%`; (cache.upBar ??= cache.upBox.querySelector('.zte-thin-bar-inner')).style.transform = `scaleX(${cache.kU > 1000 ? 1 : cache.kU * .001})`; }
         }
         
         if ((cache.info ??= it.querySelector('.info'))) {
